@@ -1,1 +1,1 @@
-Welcome to the lombrello wiki!
+Please refer to the manual.
